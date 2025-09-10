@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://media-pnq1-2.cdn.whatsapp.net/v/t61.24694-24/529468974_24608557365405076_6655943564240142302_n.jpg?ccb=11-4&oh=01_Q5Aa2gFatyTFS0I4TByikd5SV7WTJjYqybPLa7wfaYb5b4q89g&oe=68CB6E66&_nc_sid=5e03e0&_nc_cat=110" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3B82F6" />
+    <meta name="description" content="Stone Crusher Plant Management System" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Raj Khodiyar Stone Industries </title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

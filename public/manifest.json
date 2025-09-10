@@ -1,0 +1,68 @@
+{
+  "name": "Raj Khodiyar Stone Industries - Management System",
+  "short_name": "RKSI Manager",
+  "description": "Stone Crusher Plant Management System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "orientation": "any",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "https://media-pnq1-2.cdn.whatsapp.net/v/t61.24694-24/529468974_24608557365405076_6655943564240142302_n.jpg?ccb=11-4&oh=01_Q5Aa2gFatyTFS0I4TByikd5SV7WTJjYqybPLa7wfaYb5b4q89g&oe=68CB6E66&_nc_sid=5e03e0&_nc_cat=110",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://media-pnq1-2.cdn.whatsapp.net/v/t61.24694-24/529468974_24608557365405076_6655943564240142302_n.jpg?ccb=11-4&oh=01_Q5Aa2gFatyTFS0I4TByikd5SV7WTJjYqybPLa7wfaYb5b4q89g&oe=68CB6E66&_nc_sid=5e03e0&_nc_cat=110",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Create Bill",
+      "short_name": "New Bill",
+      "description": "Create a new stone crusher bill",
+      "url": "/?tab=create",
+      "icons": [
+        {
+          "src": "https://media-pnq1-2.cdn.whatsapp.net/v/t61.24694-24/529468974_24608557365405076_6655943564240142302_n.jpg?ccb=11-4&oh=01_Q5Aa2gFatyTFS0I4TByikd5SV7WTJjYqybPLa7wfaYb5b4q89g&oe=68CB6E66&_nc_sid=5e03e0&_nc_cat=110",
+          "sizes": "192x192",
+          "type": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View business dashboard",
+      "url": "/?tab=dashboard",
+      "icons": [
+        {
+          "src": "https://media-pnq1-2.cdn.whatsapp.net/v/t61.24694-24/529468974_24608557365405076_6655943564240142302_n.jpg?ccb=11-4&oh=01_Q5Aa2gFatyTFS0I4TByikd5SV7WTJjYqybPLa7wfaYb5b4q89g&oe=68CB6E66&_nc_sid=5e03e0&_nc_cat=110",
+          "sizes": "192x192",
+          "type": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "name": "Plant Material",
+      "short_name": "Plant Material",
+      "description": "Manage plant material selling",
+      "url": "/?tab=plant-material",
+      "icons": [
+        {
+          "src": "https://media-pnq1-2.cdn.whatsapp.net/v/t61.24694-24/529468974_24608557365405076_6655943564240142302_n.jpg?ccb=11-4&oh=01_Q5Aa2gFatyTFS0I4TByikd5SV7WTJjYqybPLa7wfaYb5b4q89g&oe=68CB6E66&_nc_sid=5e03e0&_nc_cat=110",
+          "sizes": "192x192",
+          "type": "image/jpeg"
+        }
+      ]
+    }
+  ]
+}
